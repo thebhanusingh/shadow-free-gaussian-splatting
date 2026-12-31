@@ -1742,3 +1742,8 @@ video metadata. Reported on its own (no comparisons with other scenes yet). Grou
 - Fill 6 (--tint-colour) was WORSE: strong blue/purple patches everywhere lifted (median area tint [0.69, 0.96, 1.74]): lit and shadow neighbours in an area are different paints, so their chroma ratio is not a lighting tint. Dropped. Fill 7 = fill 5 brightness with --brightness-only (own colour kept, no new hues possible). Running + orbit original | fill 5 | fill 7.
 - Fill 7 (brightness only, fill 5 strength): gain median 3.12 (p90 6.64). Zoomed pairs (exports/IMG_6705_orbit_fill7/zoom_pairs7.jpg), page v10: no blue/purple patches from the method; hard shadows largely gone (face under brim, back-right brim); BUT the brightened shade keeps its own colour, which is off: the brim underside reads purple-grey and glassy (180/240 deg) and parts of the back and front turn strong orange. So the shade blobs' own colours are wrong, and lifting brightness exposes it. Best shadow removal so far: fill 7; cleanest colours: fill 3. Next idea (not run): colour copied from matched lit neighbours (adjacent rule, colour part), brightness texture own.
 - 20:19 user: "keep this in log and commit them. lets run brdf on this and get the colors out. use our sun angles and try getting the shadows off" -> status.md updated (Nov 2 section), committing all new scripts + notes.
+
+## 2026-12-31: preprint PDF replaced with version 1 (December 2026)
+
+- `paper/shadow_free_gaussian_splatting_preprint.pdf` is now the author's updated version. The capture location is given as a city only; related work, limitations and an AI-tools statement were revised.
+- `paper/README.md` abstract and citation updated to match.
