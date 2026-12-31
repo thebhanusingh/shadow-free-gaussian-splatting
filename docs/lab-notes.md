@@ -1747,3 +1747,8 @@ video metadata. Reported on its own (no comparisons with other scenes yet). Grou
 
 - `paper/shadow_free_gaussian_splatting_preprint.pdf` is now the author's updated version. The capture location is given as a city only; related work, limitations and an AI-tools statement were revised.
 - `paper/README.md` abstract and citation updated to match.
+
+## 2026-12-31: paper published on Zenodo
+
+- Version 1 is public at https://doi.org/10.5281/zenodo.25816890 (CC BY 4.0). The published PDF is the same file as the one in `paper/` (matching MD5).
+- `README.md` and `paper/README.md` now link the DOI, and the citation includes it. The arXiv wording was removed.

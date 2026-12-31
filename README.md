@@ -2,7 +2,7 @@
 
 **Removing baked-in sun shadows from a finished 3D Gaussian splat captured with a single phone video.**
 
-Bhanu Singh · ongoing research, 2026 · [Paper (preprint PDF)](paper/shadow_free_gaussian_splatting_preprint.pdf)
+Bhanu Singh · ongoing research, 2026 · [Paper (preprint, DOI 10.5281/zenodo.25816890)](https://doi.org/10.5281/zenodo.25816890)
 
 ![Ground shadow removed from a splat: photo, original splat, colour fill, geometry clone stamp](figures/bear_ground_clone_stamp.jpg)
 <sub>Left to right: real photo, original splat (shadow baked in), colour-only fill (U), geometry clone stamp (W). The clone stamp brings the shadowed concrete back to 97% of the surrounding sunlit brightness, with its cracks and grain.</sub>
@@ -123,8 +123,8 @@ Related work (R3DG, GS-IR, NeRF-OSR, LumiGauss, GaRe, ShadowGS and others) is di
 ## Paper
 
 **Shadow-Free Gaussian Splatting: Sun Estimation from Cast-Shadow Geometry and Surface-Aware Inpainting of 3D Gaussian
-Splats.** Bhanu Singh, 2026. Preprint, in preparation for arXiv (cs.CV).
-[PDF](paper/shadow_free_gaussian_splatting_preprint.pdf) · [abstract and citation](paper/README.md)
+Splats.** Bhanu Singh, 2026. Preprint, version 1, Zenodo.
+[doi.org/10.5281/zenodo.25816890](https://doi.org/10.5281/zenodo.25816890) · [PDF](paper/shadow_free_gaussian_splatting_preprint.pdf) · [abstract and citation](paper/README.md)
 
 ## Repository layout
 
