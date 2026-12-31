@@ -4,8 +4,7 @@
 
 Bhanu Singh, Savannah College of Art and Design. Preprint, version 1, December 2026
 
-- [Preprint PDF](shadow_free_gaussian_splatting_preprint.pdf) (34 pages)
-- Status: preprint, in preparation for arXiv (cs.CV, cross-list cs.GR). This page will link the arXiv entry once it is posted.
+- Published on Zenodo, 31 December 2026: [doi.org/10.5281/zenodo.25816890](https://doi.org/10.5281/zenodo.25816890) (version 1, CC BY 4.0). Preprint, not peer reviewed.
 - This is an ongoing study; results on further scenes will be added in later versions.
 
 ## Abstract
@@ -19,7 +18,10 @@ A 3D Gaussian splat trained from photos taken under one sun stores the cast shad
   author = {Singh, Bhanu},
   title  = {Shadow-Free Gaussian Splatting: Sun Estimation from Cast-Shadow Geometry and Surface-Aware Inpainting of 3D Gaussian Splats},
   year   = {2026},
-  note   = {Preprint, version 1},
-  url    = {https://github.com/thebhanusingh/shadow-free-gaussian-splatting}
+  publisher = {Zenodo},
+  version = {1},
+  doi    = {10.5281/zenodo.25816890},
+  note   = {Preprint},
+  url    = {https://doi.org/10.5281/zenodo.25816890}
 }
 ```
