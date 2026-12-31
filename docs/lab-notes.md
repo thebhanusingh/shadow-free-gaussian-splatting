@@ -1753,3 +1753,4 @@ video metadata. Reported on its own (no comparisons with other scenes yet). Grou
 - Version 1 is public at https://doi.org/10.5281/zenodo.25816890 (CC BY 4.0). The published PDF is the same file as the one in `paper/` (matching MD5).
 - `README.md` and `paper/README.md` now link the DOI, and the citation includes it. The arXiv wording was removed.
 - Exact capture coordinates in these notes were replaced by the city, "Savannah, Georgia", for privacy. The sun angles are unchanged; they were computed from the exact position.
+- The PDF was then removed from `paper/`; Zenodo is the only copy to link. History on all branches was rewritten to remove the exact coordinates and the old PDFs, so commit hashes changed: re-clone, do not merge or push from an older clone.

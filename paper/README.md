@@ -4,7 +4,6 @@
 
 Bhanu Singh, Savannah College of Art and Design. Preprint, version 1, December 2026
 
-- [Preprint PDF](shadow_free_gaussian_splatting_preprint.pdf) (34 pages)
 - Published on Zenodo, 31 December 2026: [doi.org/10.5281/zenodo.25816890](https://doi.org/10.5281/zenodo.25816890) (version 1, CC BY 4.0). Preprint, not peer reviewed.
 - This is an ongoing study; results on further scenes will be added in later versions.
 

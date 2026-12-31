@@ -124,12 +124,12 @@ Related work (R3DG, GS-IR, NeRF-OSR, LumiGauss, GaRe, ShadowGS and others) is di
 
 **Shadow-Free Gaussian Splatting: Sun Estimation from Cast-Shadow Geometry and Surface-Aware Inpainting of 3D Gaussian
 Splats.** Bhanu Singh, 2026. Preprint, version 1, Zenodo.
-[doi.org/10.5281/zenodo.25816890](https://doi.org/10.5281/zenodo.25816890) · [PDF](paper/shadow_free_gaussian_splatting_preprint.pdf) · [abstract and citation](paper/README.md)
+[doi.org/10.5281/zenodo.25816890](https://doi.org/10.5281/zenodo.25816890) · [abstract and citation](paper/README.md)
 
 ## Repository layout
 
 ```
-paper/        preprint PDF, abstract and citation
+paper/        abstract and citation (PDF on Zenodo)
 figures/      the images used on this page
 docs/         plain-language explainer, run-by-run lab notes, current status, setup guides
   shadow-free-explained.md        the pipeline explained step by step
