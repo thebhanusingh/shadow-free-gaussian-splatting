@@ -932,7 +932,7 @@ on the laptop.
 
 **Ground truth.** The user supplied a sun calculator readout: altitude 55.51 deg, azimuth 172.57 deg (sunrise 07:16:00,
 culmination 13:14:48, sunset 19:13:08). The video metadata confirms the time and place: creation_time
-2026-09-28T16:58:11Z (12:58:11 EDT), GPS [location removed]. An independent NOAA calculation gives 55.5 / 172.6 deg. The user notes the readout may be off by about 0.1 deg; that is well below the fit's spread (about +/-2 deg), so it does not affect any conclusion here, and errors under about 0.1 deg are not meaningful.
+2026-09-28T16:58:11Z (12:58:11 EDT), GPS in Savannah, Georgia. An independent NOAA calculation gives 55.5 / 172.6 deg. The user notes the readout may be off by about 0.1 deg; that is well below the fit's spread (about +/-2 deg), so it does not affect any conclusion here, and errors under about 0.1 deg are not meaningful.
 
 **First run on IMG_6556** (`--centre 0.713 1.091 0.464 --radius 3.0`, out `exports/IMG_6556_sun/`, 10 min 47 s, almost
 all of it the vote pass over about 325 frames with all 2.9M opaque Gaussians in the z-buffer):
@@ -1337,8 +1337,8 @@ videos and compare the numbers with IMG_6556. Both are on concrete (the user con
 **Step 0, the inputs.** Both from `C:\Users\roach\Downloads`, iPhone 15 Pro Max, 3840x2160 at 30 fps, same driveway.
 | Video | Length | Frames | Captured (EDT) | GPS | Object | True sun (NOAA formula, start to end) |
 |---|---|---|---|---|---|---|
-| IMG_6704 | 118.3 s | 3548 | 2026-10-21 12:01:39 | [location removed] (±4.7 m) | standing scarecrow bear with pumpkin | elev 44.18 to 44.35, az 156.70 to 157.33 |
-| IMG_6705 | 75.1 s | 2253 | 2026-10-21 12:04:17 | [location removed] (±2 m) | seated bear in a cowboy hat | elev 44.40 to 44.50, az 157.55 to 157.96 |
+| IMG_6704 | 118.3 s | 3548 | 2026-10-21 12:01:39 | Savannah, Georgia | standing scarecrow bear with pumpkin | elev 44.18 to 44.35, az 156.70 to 157.33 |
+| IMG_6705 | 75.1 s | 2253 | 2026-10-21 12:04:17 | Savannah, Georgia | seated bear in a cowboy hat | elev 44.40 to 44.50, az 157.55 to 157.96 |
 - Time is from `com.apple.quicktime.creationdate` (capture start). `creation_time` (16:22Z / 16:24Z) is about 20 min
   later and looks like the file write time, so it was not used.
 - The photographer's own shadow is in a few frames of both clips: possible stage 4 false positives.
@@ -1553,7 +1553,7 @@ video metadata. Reported on its own (no comparisons with other scenes yet). Grou
 - Terminal: new tmux window `splat:bear2` (session `splat`), Windows Terminal window "Bear 2 (tmux splat:bear2)";
   the read-only ttyd + cloudflared view from 2026-10-21 was still running, so no new tunnel.
 - Repo: `~/Claude_Test` `main` = `claude/project-thread-txhi4k` (fetched, nothing to merge); bear 1 uncommitted scripts kept.
-- Metadata: GPS [location removed] (2 m), capture start 2026-10-21 12:04:17 EDT, 75.1 s. **No compass heading** in the
+- Metadata: GPS in Savannah, Georgia, capture start 2026-10-21 12:04:17 EDT, 75.1 s. **No compass heading** in the
   file (all tags checked), so only the sun's elevation can be used in the scene; its compass azimuth cannot be placed
   without knowing north in the splat. User: the bear's back faces roughly north (exact angle unknown); used only as a check.
 - Plan: elevation fixed from metadata, azimuth + receiver offset fitted from the shadow outline; our own free fits
@@ -1752,3 +1752,4 @@ video metadata. Reported on its own (no comparisons with other scenes yet). Grou
 
 - Version 1 is public at https://doi.org/10.5281/zenodo.25816890 (CC BY 4.0). The published PDF is the same file as the one in `paper/` (matching MD5).
 - `README.md` and `paper/README.md` now link the DOI, and the citation includes it. The arXiv wording was removed.
+- Exact capture coordinates in these notes were replaced by the city, "Savannah, Georgia", for privacy. The sun angles are unchanged; they were computed from the exact position.
